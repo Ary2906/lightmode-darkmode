@@ -1,0 +1,66 @@
+<<<<<<< HEAD
+body {
+  background: #e9ecef;
+=======
+
+
+
+
+
+
+
+
+
+
+
+
+
+body {
+  background-color: var(--bg-primary);
+>>>>>>> f2424f0 (inital commit)
+  font-family: Arial, Helvetica, sans-serif;
+  margin: 0;
+  padding: 0;
+  min-height: 100vh;
+  min-width: 100vw;
+}
+
+.App {
+<<<<<<< HEAD
+  background: #e9ecef;
+=======
+  background-color: var(--bg-primary);
+>>>>>>> f2424f0 (inital commit)
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+<<<<<<< HEAD
+=======
+  position: relative;
+}
+
+.theme-toggle {
+  position: absolute;
+  top: 20px;
+  right: 20px;
+  background-color: var(--button-bg);
+  color: var(--button-text);
+  border: none;
+  padding: 10px 15px;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: 600;
+  transition: background-color 0.3s ease;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+}
+
+.theme-toggle:hover {
+  background-color: var(--button-hover);
+}
+
+.theme-toggle:active {
+  transform: scale(0.98);
+>>>>>>> f2424f0 (inital commit)
+}

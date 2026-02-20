@@ -1,0 +1,254 @@
+.window {
+<<<<<<< HEAD
+  background: #e9ecef;
+=======
+  background: var(--bg-primary);
+>>>>>>> f2424f0 (inital commit)
+  border-radius: 0;
+  box-shadow: none;
+  margin: 0;
+  max-width: none;
+  width: 100vw;
+  height: 100vh;
+  padding: 0;
+  border: none;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+<<<<<<< HEAD
+=======
+  transition: background-color 0.3s ease;
+>>>>>>> f2424f0 (inital commit)
+}
+
+.form-container {
+  padding: 16px;
+<<<<<<< HEAD
+  background: #e9ecef;
+=======
+  background: var(--bg-primary);
+>>>>>>> f2424f0 (inital commit)
+  border: none;
+  width: 100vw;
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+<<<<<<< HEAD
+=======
+  transition: background-color 0.3s ease;
+>>>>>>> f2424f0 (inital commit)
+}
+
+.form-header {
+  width: 100%;
+  box-sizing: border-box;
+  max-width: 500px;
+  margin-left: auto;
+  margin-right: auto;
+<<<<<<< HEAD
+  background: #f5f6fa;
+  border: 1px solid #cfd8dc;
+=======
+  background: var(--bg-secondary);
+  border: 1px solid var(--border-color);
+>>>>>>> f2424f0 (inital commit)
+  border-radius: 6px;
+  padding: 32px 32px 24px 32px;
+  text-align: center;
+  margin-bottom: 20px;
+<<<<<<< HEAD
+=======
+  transition: background-color 0.3s ease, border-color 0.3s ease;
+>>>>>>> f2424f0 (inital commit)
+}
+
+.form-header h2 {
+  margin: 0 0 8px 0;
+<<<<<<< HEAD
+  color: #333;
+=======
+  color: var(--text-primary);
+>>>>>>> f2424f0 (inital commit)
+  font-size: 1.5em;
+}
+
+.form-header p {
+  margin: 0;
+<<<<<<< HEAD
+  color: #555;
+=======
+  color: var(--text-secondary);
+>>>>>>> f2424f0 (inital commit)
+  font-size: 1em;
+}
+
+form {
+<<<<<<< HEAD
+  background: #f5f6fa;
+  border: 1px solid #cfd8dc;
+=======
+  background: var(--bg-secondary);
+  border: 1px solid var(--border-color);
+>>>>>>> f2424f0 (inital commit)
+  border-radius: 6px;
+  padding: 20px 16px 16px 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  width: 100%;
+  box-sizing: border-box;
+  max-width: 500px;
+  margin-left: auto;
+  margin-right: auto;
+<<<<<<< HEAD
+=======
+  transition: background-color 0.3s ease, border-color 0.3s ease;
+>>>>>>> f2424f0 (inital commit)
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 0;
+}
+
+label {
+  font-weight: 500;
+<<<<<<< HEAD
+  color: #444;
+=======
+  color: var(--text-primary);
+>>>>>>> f2424f0 (inital commit)
+  margin-bottom: 2px;
+  font-size: 1em;
+}
+
+input[type="text"],
+input[type="email"],
+select {
+  width: 100%;
+  padding: 8px;
+<<<<<<< HEAD
+  border: 1px solid #cfd8dc;
+  border-radius: 4px;
+  font-size: 1em;
+  background: #fff;
+  margin-bottom: 8px;
+  box-sizing: border-box;
+=======
+  border: 1px solid var(--input-border);
+  border-radius: 4px;
+  font-size: 1em;
+  background: var(--input-bg);
+  color: var(--text-primary);
+  margin-bottom: 8px;
+  box-sizing: border-box;
+  transition: background-color 0.3s ease, color 0.3s ease, border-color 0.3s ease;
+>>>>>>> f2424f0 (inital commit)
+}
+
+textarea {
+  width: 100%;
+  min-height: 80px;
+  padding: 8px;
+<<<<<<< HEAD
+  border: 1px solid #cfd8dc;
+  border-radius: 4px;
+  font-size: 1em;
+  background: #fff;
+  margin-bottom: 4px;
+  resize: vertical;
+  box-sizing: border-box;
+=======
+  border: 1px solid var(--input-border);
+  border-radius: 4px;
+  font-size: 1em;
+  background: var(--input-bg);
+  color: var(--text-primary);
+  margin-bottom: 4px;
+  resize: vertical;
+  box-sizing: border-box;
+  transition: background-color 0.3s ease, color 0.3s ease, border-color 0.3s ease;
+>>>>>>> f2424f0 (inital commit)
+}
+
+.radio-group {
+  display: flex;
+  gap: 16px;
+  margin-bottom: 0;
+  align-items: center;
+}
+
+.radio-group label {
+  font-weight: normal;
+<<<<<<< HEAD
+  color: #444;
+=======
+  color: var(--text-primary);
+>>>>>>> f2424f0 (inital commit)
+  font-size: 1em;
+}
+
+.desc {
+<<<<<<< HEAD
+  color: #888;
+=======
+  color: var(--text-secondary);
+>>>>>>> f2424f0 (inital commit)
+  font-size: 0.95em;
+  margin-bottom: 8px;
+}
+
+.form-actions {
+  margin-top: 8px;
+  display: flex;
+  justify-content: center;
+}
+
+button[type="submit"] {
+<<<<<<< HEAD
+  background: #4a90e2;
+  color: #fff;
+=======
+  background: var(--button-bg);
+  color: var(--button-text);
+>>>>>>> f2424f0 (inital commit)
+  border: none;
+  border-radius: 4px;
+  padding: 10px 0;
+  font-size: 1.1em;
+  font-weight: bold;
+  cursor: pointer;
+  width: 100%;
+  transition: background 0.2s;
+}
+
+button[type="submit"]:hover {
+<<<<<<< HEAD
+  background: #357ab8;
+=======
+  background: var(--button-hover);
+>>>>>>> f2424f0 (inital commit)
+}
+
+@media (min-width: 700px) {
+  .window {
+    max-width: 700px;
+    padding: 0 0 24px 0;
+  }
+
+  .form-container {
+    padding: 32px;
+  }
+
+  form {
+    padding: 32px 32px 24px 32px;
+  }
+
+  button[type="submit"] {
+    width: 200px;
+  }
+}
